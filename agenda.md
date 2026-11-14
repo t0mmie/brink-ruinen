@@ -24,4 +24,4 @@ title: Agenda
 
 21 maart 2027 café De Keijzer in Lochem
 
-16 april 2017 20.00 uur café Brinkzicht samen met Ruunder Basalt
+04 juni 2027 20.00 uur café Brinkzicht samen met Ruunder Basalt
