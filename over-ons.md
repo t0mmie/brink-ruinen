@@ -25,8 +25,4 @@ photos:
   - photo: /public/assets/images/brinkzicht binnen.jpg
     size: 3/3
     name: In ons stamcafe
-  - photo: /public/assets/images/gijs-1.jpg
-    size: 1/3
-    name: Gijs en zang
-    description: Mondharmonica en zang
 ---
